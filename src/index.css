@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root{--bg:#faf6ee;--card:#fff;--ink:#2e2a3b;--mute:#7b7689;--lav:#e6e0f7;--lavd:#7a62c9;--sage:#dfeadd;--sagd:#5f8a5f;--line:#ece6da;--g0:#e4e1dc;--g1:#c5dcc3;--g2:#8fc08c;--g3:#4f9a54;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+:root[data-theme=dark]{--bg:#17151f;--card:#221f2d;--ink:#eeeaf7;--mute:#a29bb5;--lav:#342d52;--lavd:#c3b5f3;--sage:#2b3d2c;--sagd:#a9cfa7;--line:#322e41;--g0:#2c2938;--g1:#35553a;--g2:#3f7d48;--g3:#58b062;color-scheme:dark}
+html,body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:18px;box-shadow:0 4px 20px rgba(80,60,120,.07);animation:in .3s ease}
+@keyframes in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.btn{border-radius:14px;padding:10px 16px;background:var(--lavd);color:var(--bg);font-weight:600;border:0;cursor:pointer;transition:.2s}
+.btn:hover{filter:brightness(1.08)}.btn:disabled{opacity:.4;cursor:not-allowed}
+.btn.alt{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.inp{background:transparent;border:1px solid var(--line);border-radius:10px;padding:6px 10px;color:var(--ink);width:100%}
+.mute{color:var(--mute)}.h{font-weight:700;font-size:1.05rem;margin:0 0 10px}
+.cell{width:12px;height:12px;border-radius:3px;background:var(--g0)}
+.l1{background:var(--g1)}.l2{background:var(--g2)}.l3{background:var(--g3)}
+.nav{display:flex;align-items:center;gap:10px;padding:10px 14px;border-radius:14px;border:0;background:none;color:var(--ink);cursor:pointer;width:100%;text-align:left;transition:.2s}
+.nav.on{background:var(--lav);color:var(--lavd);font-weight:600}
+.bar{height:8px;border-radius:99px;background:var(--line);overflow:hidden}.bar>i{display:block;height:100%;background:var(--sagd);transition:width .4s}
+input[type=checkbox]{width:20px;height:20px;accent-color:var(--lavd)}
